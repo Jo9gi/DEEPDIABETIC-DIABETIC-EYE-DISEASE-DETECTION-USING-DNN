@@ -31,3 +31,7 @@ Thumbs.db
 DiabeticApp/static/*.jpg
 DiabeticApp/static/*.jpeg
 DiabeticApp/static/*.png
+
+# Large model files (download separately)
+model/*.hdf5
+model/*.h5
