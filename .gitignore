@@ -1,33 +1,30 @@
-# Python
+# Python / Virtual Environment
+venv_modern/
+__pycache__/
 *.py[cod]
 *$py.class
 *.so
-__pycache__/
-*.egg-info/
+.env
 
-# Virtual Environment
-venv/
-env/
-ENV/
+# Next.js / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+.DS_Store
+*.local
 
-# Django
+# AI Models & Data
+# We will use Git LFS for these, but we ignore the raw Dataset
+Dataset/
 *.log
-#db.sqlite3
-*.pot
-*.pyc
-local_settings.py
+test_api.py
+test_output.txt
+test_resnet.txt
+test_api_resnet.txt
 
-# IDE
+# IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Static files
-DiabeticApp/static/*.jpg
-DiabeticApp/static/*.jpeg
-DiabeticApp/static/*.png
