@@ -82,7 +82,7 @@ npm run dev
 ---
 
 ## 👨‍💻 Author
-**[Your Name]** - AI Developer
+**Joginaidu Surla** - AI Developer
 
 ---
 *Disclaimer: This system is for clinical research and educational purposes only. Always consult a certified ophthalmologist for medical decisions.*
